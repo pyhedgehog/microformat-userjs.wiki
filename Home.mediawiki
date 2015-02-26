@@ -1,0 +1,29 @@
+## Preface
+
+* <http://microformats.org/>
+* <http://microformats.org/wiki/hCard>
+* <https://mike.kaply.com/tag/operator/>
+
+## Enrichers implemented in this repository:
+
+* [[LiveJournal_hCard]]
+
+## Related links
+
+* <https://addons.mozilla.org/en-US/firefox/addon/accelerators/>
+* <https://addons.mozilla.org/en-US/firefox/addon/semantic-radar/>
+* <https://addons.mozilla.org/en-US/firefox/addon/semantic-checker/>
+* <https://addons.mozilla.org/en-US/firefox/addon/foafox/>
+* <https://addons.mozilla.org/en-US/firefox/collections/andriusz/semantic-az/>
+* <https://addons.mozilla.org/en-US/firefox/addon/semdrops/>
+* <https://addons.mozilla.org/en-US/firefox/addon/tails-export/>
+* <https://addons.mozilla.org/en-US/firefox/addon/operator/>
+* <https://addons.mozilla.org/en-US/firefox/addon/similarweb-sites-recommendatio/>
+* <https://addons.mozilla.org/en-US/firefox/addon/dublin-core-viewer/>
+* <https://addons.mozilla.org/en-US/firefox/addon/dublin-core-neviewer/>
+* <https://addons.mozilla.org/en-US/firefox/addon/exif-viewer/>
+* <https://addons.mozilla.org/en-US/firefox/addon/semdrops/>
+* <http://www.dublincore.org/documents/dcq-html/>
+* <https://developer.mozilla.org/en-US/docs/Using_microformats>
+* <https://msdn.microsoft.com/en-us/library/cc304163%28VS.85%29.aspx>
+* <http://microformats.org/wiki/OpenService_Extensions>
