@@ -1,7 +1,7 @@
-Sample scripts that adds [hCard](http://microformats.org/wiki/hCard)s for every LJ-user links.
+Sample scripts that adds [hCard](http://microformats.org/wiki/hCard) and [h-card](http://microformats.org/wiki/h-card) microformats for every LJ-user links.
 
 1. LiveJournal already use hCard format for page owner, however logged-in user and comment authors are not wrapped as hCard's.
-3. For learning purposes there are two scripts - one uses DOM API directly and should work on every browser/addons configuration.
+1. For learning purposes there are two scripts - one uses DOM API directly and should work on every browser/addons configuration.
 
 ## hcard1-livejournal.user.js
 
