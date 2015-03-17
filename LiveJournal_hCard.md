@@ -15,4 +15,10 @@ It don't catches commenters in LJ-styles where comments loaded as &lt;iframe&gt;
 
 This version uses jQuery loaded by LJ page.
 
-It doesn't works in Scriptish.
+Currently this script is not compatible with all browsers/addons:
+* Firefox+Greasemonkey - ![](https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Yes_check.svg/20px-Yes_check.svg.png)good
+* Firefox+Stylish - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/X_mark.svg/20px-X_mark.svg.png)dead
+* Chrome - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Yellow_check.svg/20px-Yellow_check.svg.png)unknown
+* Chrome+Tampermonkey? - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Yellow_check.svg/20px-Yellow_check.svg.png)unknown
+* Chromium - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Yellow_check.svg/20px-Yellow_check.svg.png)unknown
+* Opera - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Yellow_check.svg/20px-Yellow_check.svg.png)unknown
