@@ -2,11 +2,14 @@
 
 * <http://microformats.org/>
 * <http://microformats.org/wiki/hCard>
+* <http://microformats.org/wiki/adr>
+* <http://microformats.org/wiki/h-adr>
 * <https://mike.kaply.com/tag/operator/>
 
 ## Enrichers implemented in this repository:
 
 * [[LiveJournal_hCard]]
+* [[LiveJournal_adr]]
 
 ## Related links
 
