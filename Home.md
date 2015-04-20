@@ -37,3 +37,4 @@
 * <https://forum.tampermonkey.net/viewtopic.php?f=16&t=75&sid=9c65a4ab911849c2ead0d3dae9e843f0>
 * <https://developer.chrome.com/extensions/content_scripts>
 * <https://developer.chrome.com/extensions/match_patterns>
+* <http://www.webcitation.org/getfile?fileid=1517f90a646a7a3a439f3d5ae51d9d9d9e35872d>
