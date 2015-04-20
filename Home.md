@@ -12,6 +12,8 @@
 
 * [[LiveJournal_hCard]]
 * [[LiveJournal_adr]]
+* [[BigBilet_hCalendar]]
+* [[AmdocsWigloo_hCard]]
 
 ## Related links
 
