@@ -32,3 +32,8 @@
 * <https://developer.mozilla.org/en-US/docs/Using_microformats>
 * <https://msdn.microsoft.com/en-us/library/cc304163%28VS.85%29.aspx>
 * <http://microformats.org/wiki/OpenService_Extensions>
+--
+* <http://blog.jonudell.net/2007/04/23/greasemonkeying-with-ie/>
+* <https://forum.tampermonkey.net/viewtopic.php?f=16&t=75&sid=9c65a4ab911849c2ead0d3dae9e843f0>
+* <https://developer.chrome.com/extensions/content_scripts>
+* <https://developer.chrome.com/extensions/match_patterns>
