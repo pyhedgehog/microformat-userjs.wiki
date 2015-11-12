@@ -1,7 +1,7 @@
 ## Script
 
-[adr-livejournal.user.js source](https://github.com/pyhedgehog/microformat-userjs/blob/master/adr-livejournal.user.js)  
-[Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/adr-livejournal.user.js)
+[adr-livejournal.user.js source](https://github.com/pyhedgehog/microformat-userjs/blob/master/userjs/adr-livejournal.user.js)  
+[Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/userjs/adr-livejournal.user.js)
 
 ## Description
 

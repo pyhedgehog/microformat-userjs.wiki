@@ -1,7 +1,7 @@
 ## Script
 
-[event-bigbilet.user.js source](https://github.com/pyhedgehog/microformat-userjs/blob/master/event-bigbilet.user.js)  
-[Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/event-bigbilet.user.js)
+[event-bigbilet.user.js source](https://github.com/pyhedgehog/microformat-userjs/blob/master/userjs/event-bigbilet.user.js)  
+[Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/userjs/event-bigbilet.user.js)
 
 ## Description
 

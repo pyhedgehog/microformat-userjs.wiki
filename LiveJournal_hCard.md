@@ -5,8 +5,8 @@ Sample scripts that adds [hCard](http://microformats.org/wiki/hCard) and [h-card
 
 ## hcard1-livejournal.user.js
 
-[hcard1-livejournal.user.js source](https://github.com/pyhedgehog/microformat-userjs/blob/master/hcard1-livejournal.user.js)  
-[Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/hcard1-livejournal.user.js)
+[hcard1-livejournal.user.js source](https://github.com/pyhedgehog/microformat-userjs/blob/master/userjs/hcard1-livejournal.user.js)  
+[Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/userjs/hcard1-livejournal.user.js)
 
 This is generic DOM version.
 
@@ -16,8 +16,8 @@ It don't catches commenters in LJ-styles where comments loaded as &lt;iframe&gt;
 
 ## hcard2-livejournal.user.js
 
-[hcard2-livejournal.user.js source](https://github.com/pyhedgehog/microformat-userjs/blob/master/hcard2-livejournal.user.js)  
-[Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/hcard2-livejournal.user.js)
+[hcard2-livejournal.user.js source](https://github.com/pyhedgehog/microformat-userjs/blob/master/userjs/hcard2-livejournal.user.js)  
+[Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/userjs/hcard2-livejournal.user.js)
 
 This version uses jQuery loaded by LJ page.
 
