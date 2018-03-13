@@ -10,10 +10,10 @@
 
 ## Enrichers implemented in this repository:
 
-* [[LiveJournal_hCard]]
-* [[LiveJournal_adr]]
-* [[BigBilet_hCalendar]]
-* [[AmdocsWigloo_hCard]]
+* [[LiveJournal_hCard]] ([Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/userjs/hcard1-livejournal.user.js))
+* [[LiveJournal_adr]] ([Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/userjs/adr-livejournal.user.js))
+* [[BigBilet_hCalendar]] ([Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/userjs/event-bigbilet.user.js))
+* <s>[[AmdocsWigloo_hCard]] ([Install](https://raw.githubusercontent.com/pyhedgehog/microformat-userjs/master/userjs/hcard-wigloo-amdocs.user.js))</s> (outdated)
 
 ## Related links
 
