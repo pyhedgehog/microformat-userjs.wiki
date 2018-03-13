@@ -34,6 +34,8 @@
 * <https://developer.mozilla.org/en-US/docs/Using_microformats>
 * <https://msdn.microsoft.com/en-us/library/cc304163%28VS.85%29.aspx>
 * <http://microformats.org/wiki/OpenService_Extensions>
+* <https://chrome.google.com/webstore/detail/microformats/oalbifknmclbnmjlljdemhjjlkmppjjl>
+* <https://chrome.google.com/webstore/detail/microformats-reader/phphllmalbniljekjimmalackdppmoif>
 
 *****
 
